@@ -9,14 +9,15 @@ on:
   #  - data/**
   #  - docs/**
   #  - '**/*.md'
-  push:
-    branches:
-    - master
-    paths-ignore:
-    - config/**
-    - data/**
-    - docs/**
-    - '**/*.md'
+  #push:
+  #  branches:
+  #  - master
+  #  paths-ignore:
+  #  - config/**
+  #  - data/**
+  #  - docs/**
+  #  - '**/*.md'
+  workflow_dispatch:
 
 jobs:
   build:

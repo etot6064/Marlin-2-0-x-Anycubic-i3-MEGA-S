@@ -21,7 +21,7 @@ on:
 jobs:
   build:
     name: Build
-    if: github.repository == 'knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S'
+    if: github.repository == 'etot6064/Marlin-2-0-x-Anycubic-i3-MEGA-S'
 
     runs-on: ubuntu-latest
 
@@ -29,18 +29,6 @@ jobs:
        matrix:
          platform:
          # Knutwurst Base Environments
-         - MEGA_1G
-         - MEGA_1G_TMC
-         - MEGA_1G_BLT_10
-         - MEGA_1G_BLT_11
-         - MEGA_1G_TMC_BLT_10
-         - MEGA_1G_TMC_BLT_11
-         - MEGA
-         - MEGA_TMC
-         - MEGA_BLT_10
-         - MEGA_BLT_11
-         - MEGA_TMC_BLT_10
-         - MEGA_TMC_BLT_11
          - MEGA_S
          - MEGA_S_TMC
          - MEGA_S_BLT_10
@@ -53,40 +41,6 @@ jobs:
          - MEGA_S_DGUS_BLT_11
          - MEGA_S_DGUS_TMC_BLT_10
          - MEGA_S_DGUS_TMC_BLT_11
-         - MEGA_X
-         - MEGA_X_TMC
-         - MEGA_X_BLT_10
-         - MEGA_X_BLT_11
-         - MEGA_X_TMC_BLT_10
-         - MEGA_X_TMC_BLT_11
-         - MEGA_X_DGUS
-         - MEGA_X_DGUS_TMC
-         - MEGA_X_DGUS_BLT_10
-         - MEGA_X_DGUS_BLT_11
-         - MEGA_X_DGUS_TMC_BLT_10
-         - MEGA_X_DGUS_TMC_BLT_11
-         - MEGA_P_DGUS
-         - MEGA_P_DGUS_TMC
-         - MEGA_P_DGUS_BLT_10
-         - MEGA_P_DGUS_BLT_11
-         - MEGA_P_DGUS_TMC_BLT_10
-         - MEGA_P_DGUS_TMC_BLT_11
-         - CHIRON
-         - CHIRON_TMC
-         - CHIRON_DGUS
-         - CHIRON_DGUS_TMC
-         - 4MAXP2
-         - 4MAXP2_TMC
-         - 4MAXP2_BLT_10
-         - 4MAXP2_BLT_11
-         - 4MAXP2_TMC_BLT_10
-         - 4MAXP2_TMC_BLT_11
-         - 4MAXP2_DGUS
-         - 4MAXP2_DGUS_TMC
-         - 4MAXP2_DGUS_BLT_10
-         - 4MAXP2_DGUS_BLT_11
-         - 4MAXP2_DGUS_TMC_BLT_10
-         - 4MAXP2_DGUS_TMC_BLT_11
 
     steps:
 
@@ -130,7 +84,7 @@ jobs:
     name: Merge All Artifacts
     needs: build
     runs-on: ubuntu-latest
-    if: github.repository == 'knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S'
+    if: github.repository == 'etot6064/Marlin-2-0-x-Anycubic-i3-MEGA-S'
 
     steps:
     - name: Merge all artifacts into one
